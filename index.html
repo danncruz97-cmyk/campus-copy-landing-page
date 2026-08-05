@@ -34,11 +34,11 @@
   "name": "Campus Copy",
   "description": "Gráfica rápida em Petrolina para impressão de apostilas, TCCs, panfletos, cartões de visita, banners e materiais personalizados via WhatsApp.",
   "image": "https://www.campuscopy.com.br/og-image.jpg",
-  "telephone": "+55-87-99999-9999",
+  "telephone": "+55-87-91024607",
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Endereço a definir",
+    "streetAddress": "Cidade Universitária, entre a FACAPE e a UPE (próximo ao Nassau)",
     "addressLocality": "Petrolina",
     "addressRegion": "PE",
     "addressCountry": "BR"
@@ -423,7 +423,7 @@
   .diff-grid{
     margin-top:48px;
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
     gap:24px;
   }
   @media (max-width:860px){ .diff-grid{ grid-template-columns:1fr; } }
@@ -788,6 +788,13 @@
           <h3>Zero burocracia</h3>
           <p>Esqueça as filas. Você faz o pedido, aprova o orçamento e tira suas dúvidas diretamente pelo WhatsApp.</p>
         </div>
+        <div class="diff-card reveal">
+          <div class="diff-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <h3>Localização estratégica</h3>
+          <p>Estamos no coração da Cidade Universitária, entre a FACAPE e a UPE, a poucos passos do Nassau e de colégios da região. Perfeito para imprimir e retirar seu material sem sair do caminho.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -937,7 +944,7 @@
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
           <div class="faq-answer">
-            <p>Trabalhamos com retirada rápida e prática em nosso endereço. Caso precise de entrega, consulte nossa equipe via WhatsApp para verificarmos a disponibilidade e a taxa de motoboy para o seu bairro.</p>
+            <p>Trabalhamos com retirada rápida e prática em nosso endereço, bem no meio da Cidade Universitária, entre a FACAPE e a UPE e pertinho do Nassau e de colégios da região. Caso precise de entrega, consulte nossa equipe via WhatsApp para verificarmos a disponibilidade e a taxa de motoboy para o seu bairro.</p>
           </div>
         </div>
         <div class="faq-item">
@@ -991,9 +998,9 @@
           Campus Copy
         </div>
 
-        <!-- EDITAR: endereço e horário reais da gráfica -->
+        <!-- EDITAR: endereço completo real da gráfica -->
         <div class="footer-info">
-          <span>📍 Endereço a definir, Petrolina/PE</span>
+          <span>📍 Cidade Universitária, entre a FACAPE e a UPE (próx. Nassau), Petrolina/PE</span>
           <span>🕒 Segunda a sexta, 8h às 18h · Sábado, 8h às 12h</span>
         </div>
 
@@ -1023,7 +1030,7 @@
   // CONFIGURAÇÃO: troque o número aqui uma única vez
   // Formato: código do país + DDD + número, só dígitos.
   // ============================================================
-  const WHATSAPP_NUMBER = "5587999999999"; // EDITAR: número real da Campus Copy
+  const WHATSAPP_NUMBER = "558791024607";
 
   document.querySelectorAll('.js-whatsapp').forEach(function (el) {
     const msg = el.getAttribute('data-msg') || 'Olá! Vim pelo site da Campus Copy.';
